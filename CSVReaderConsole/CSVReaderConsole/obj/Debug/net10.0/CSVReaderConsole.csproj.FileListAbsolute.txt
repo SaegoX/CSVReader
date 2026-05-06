@@ -1,0 +1,14 @@
+C:\Users\Sagae\source\repos\CSVReaderConsole\CSVReaderConsole\bin\Debug\net10.0\CSVReaderConsole.exe
+C:\Users\Sagae\source\repos\CSVReaderConsole\CSVReaderConsole\bin\Debug\net10.0\CSVReaderConsole.deps.json
+C:\Users\Sagae\source\repos\CSVReaderConsole\CSVReaderConsole\bin\Debug\net10.0\CSVReaderConsole.runtimeconfig.json
+C:\Users\Sagae\source\repos\CSVReaderConsole\CSVReaderConsole\bin\Debug\net10.0\CSVReaderConsole.dll
+C:\Users\Sagae\source\repos\CSVReaderConsole\CSVReaderConsole\bin\Debug\net10.0\CSVReaderConsole.pdb
+C:\Users\Sagae\source\repos\CSVReaderConsole\CSVReaderConsole\obj\Debug\net10.0\CSVReaderConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sagae\source\repos\CSVReaderConsole\CSVReaderConsole\obj\Debug\net10.0\CSVReaderConsole.AssemblyInfoInputs.cache
+C:\Users\Sagae\source\repos\CSVReaderConsole\CSVReaderConsole\obj\Debug\net10.0\CSVReaderConsole.AssemblyInfo.cs
+C:\Users\Sagae\source\repos\CSVReaderConsole\CSVReaderConsole\obj\Debug\net10.0\CSVReaderConsole.csproj.CoreCompileInputs.cache
+C:\Users\Sagae\source\repos\CSVReaderConsole\CSVReaderConsole\obj\Debug\net10.0\CSVReaderConsole.dll
+C:\Users\Sagae\source\repos\CSVReaderConsole\CSVReaderConsole\obj\Debug\net10.0\refint\CSVReaderConsole.dll
+C:\Users\Sagae\source\repos\CSVReaderConsole\CSVReaderConsole\obj\Debug\net10.0\CSVReaderConsole.pdb
+C:\Users\Sagae\source\repos\CSVReaderConsole\CSVReaderConsole\obj\Debug\net10.0\CSVReaderConsole.genruntimeconfig.cache
+C:\Users\Sagae\source\repos\CSVReaderConsole\CSVReaderConsole\obj\Debug\net10.0\ref\CSVReaderConsole.dll
